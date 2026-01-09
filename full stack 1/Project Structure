@@ -1,0 +1,14 @@
+social-media-app/
+│
+├── server.js
+├── package.json
+│
+├── models/
+│   ├── User.js
+│   ├── Post.js
+│   └── Comment.js
+│
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
